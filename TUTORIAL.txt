@@ -1,0 +1,46 @@
+TUTORIAL INSTALASI & PEMAKAIAN (STEP BY STEP)
+
+Langkah 1 — Extract File Proyek
+1. Klik kanan file .zip proyek.
+2. Pilih “Extract All”.
+3. Tentukan tujuan extract ke folder: C:\xampp\htdocs\
+4. Pastikan setelah extract, folder proyek bernama: absen-desa
+   Contoh path akhir: C:\xampp\htdocs\absen-desa
+
+Langkah 2 — Nyalakan Apache & MySQL di XAMPP
+1. Buka XAMPP Control Panel.
+2. Klik tombol Start pada “Apache”.
+3. Klik tombol Start pada “MySQL”.
+4. Pastikan status Apache dan MySQL sudah “Running”.
+
+Langkah 3 — Import Database
+1. Buka browser (Chrome/Edge).
+2. Akses phpMyAdmin: http://localhost/phpmyadmin
+3. Klik tab “Import”.
+4. Klik tombol “Choose File”.
+5. Pilih file database.sql dari folder proyek:
+   C:\xampp\htdocs\absen-desa\database.sql
+6. Klik tombol “Go” di bagian bawah.
+7. Tunggu sampai muncul pesan sukses.
+   Database yang dibuat: absen_desa
+
+Langkah 4 — Akses Website
+1. Buka browser.
+2. Akses halaman login pegawai:
+   http://localhost/absen-desa/
+3. Akses halaman login admin (jika perlu):
+   http://localhost/absen-desa/auth/admin
+
+Akun Default yang Bisa Dipakai
+1) Admin:
+   - Username: admin
+   - Password: admin123
+2) User:
+   - Username: sekdes
+   - Password: sekdes123
+
+Jika Halaman Tidak Muncul
+1. Pastikan Apache dan MySQL di XAMPP sudah “Running”.
+2. Pastikan folder proyek benar: C:\xampp\htdocs\absen-desa
+3. Pastikan URL yang dibuka benar: http://localhost/absen-desa/
+4. Coba refresh browser (Ctrl+R).

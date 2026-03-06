@@ -1,0 +1,43 @@
+@startuml
+' Konfigurasi Style Mengikuti Gambar Referensi
+left to right direction
+skinparam linetype ortho
+skinparam actor {
+    BackgroundColor white
+    BorderColor black
+}
+skinparam usecase {
+    BackgroundColor white
+    BorderColor black
+}
+
+' Definisi Aktor
+actor "admin" as admin
+actor "user" as user
+
+' SISI ADMIN (KIRI)
+admin -- (login)
+(login) <.. (dashboard admin) : include
+
+(dashboard admin) ..> (kelola data pegawai) : include
+(dashboard admin) ..> (monitoring kehadiran) : include
+(dashboard admin) ..> (cetak laporan) : include
+(dashboard admin) ..> (pengaturan radius) : include
+(dashboard admin) ..> (logout) : include
+
+' SISI USER (KANAN)
+(beranda) -- user
+(daftar akun) ..> (beranda) : extend
+(login user) ..> (beranda) : extend
+
+(login user) ..> (dashboard user) : include
+(dashboard user) ..> (absen masuk gps) : include
+(dashboard user) ..> (absen pulang gps) : include
+(dashboard user) ..> (lihat riwayat) : include
+(dashboard user) ..> (update profil) : include
+(dashboard user) ..> (logout) : include
+
+' Layout Adjustment
+(dashboard admin) -[hidden]right- (dashboard user)
+
+@enduml
